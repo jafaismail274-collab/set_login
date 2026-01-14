@@ -1,0 +1,87 @@
+*{
+    margin:0;
+    padding:0;
+}
+.head{
+    background-color: orange;
+    display:flex;
+    justify-content: space-between;
+    
+}
+.head ul{
+    display:flex;
+    list-style:none;
+}
+ul li{
+    margin-left:50px;
+    margin-right: 50px;
+    margin-top:25px;
+}
+li a{
+    color:black;
+    text-decoration: none;
+}
+li a:hover{
+    color:white;
+}
+.body{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap:wrap;
+}
+.form form{
+    display:flex;
+    flex-direction:column;
+    background-color: black;
+    margin-left:-100px;
+    border-radius: 15px;
+    margin-top: -20px;
+}
+form label{
+    line-height:30px;
+    color:white;
+    padding:10px;
+}
+form input{
+    height: 30px;
+    width: 300px;
+    color: white;
+    margin-left:10px;
+    margin-right: 10px;
+}
+form input[type="submit"]{
+    background-color: orange;
+}
+form h1{
+    margin-left:85px;
+    color:orange;
+}
+.text{
+    position: relative;
+    margin-top: 100px;
+}
+.hello{
+    position:relative;
+    color:orange;
+    top:100px;
+    left:300px;
+    font-size:100px;
+    animation-name: anim;
+    animation-duration: 3s;
+}
+@keyframes anim{
+    to{
+        transform: rotate(20deg);
+    }
+    from{
+        transition: 20px;
+    }
+
+}
+span{
+    color:orange;
+}
+.form{
+    position: relative;
+    margin-top: 50px;
+}
